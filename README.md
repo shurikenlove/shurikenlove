@@ -20,4 +20,4 @@ $\color{#924031}{\text{Whiny pleading and stupid explanations !}}$ </p>
   
   $\color{#9c9dd8}{\text{No hesitation, with no hesitation !}}$ </p>
 
-$\color{#2e2f33}{\text{profile picture by my cool friend elias aka __deadcypher}}$ </p>
+$\color{#2e2f33}{\text{profile picture by my cool friend elias aka deadcypher}}$ </p>
